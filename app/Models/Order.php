@@ -17,6 +17,7 @@ class Order extends Model
         'tax',
         'discount',
         'payment_method',
+        'order_source',
         'status',
         'cashier_id'
     ];

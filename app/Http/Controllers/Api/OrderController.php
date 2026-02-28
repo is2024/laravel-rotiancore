@@ -22,6 +22,7 @@ class OrderController extends Controller
         // 'tax',
         // 'discount',
         // 'payment_method',
+        // 'order_source',
         // 'status',
         // 'cashier_id'
 
@@ -33,6 +34,7 @@ class OrderController extends Controller
             'tax' => 'required|numeric',
             'discount' => 'required|numeric',
             'payment_method' => 'required|string',
+            'order_source' => 'nullable|string|max:50',
         ]);
 
         $order = Order::create([
@@ -44,6 +46,7 @@ class OrderController extends Controller
             'tax' => $request->tax,
             'discount' => $request->discount,
             'payment_method' => $request->payment_method,
+            'order_source' => $request->order_source,
             'status' => 'success',
             'cashier_id' => $request->user()->id,
         ]);

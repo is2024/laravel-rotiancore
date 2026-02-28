@@ -74,3 +74,5 @@ Route::delete('/delete-business-setting/{id}', [App\Http\Controllers\Api\Busines
 
 //sales report
 Route::post('/get-daily-sales-report', [App\Http\Controllers\Api\SalesReportController::class, 'getDailySalesReport'])->middleware('auth:sanctum');
+Route::post('/get-weekly-sales-report', [App\Http\Controllers\Api\SalesReportController::class, 'getWeeklySalesReport'])->middleware('auth:sanctum');
+Route::post('/get-monthly-sales-report', [App\Http\Controllers\Api\SalesReportController::class, 'getMonthlySalesReport'])->middleware('auth:sanctum');
